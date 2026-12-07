@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Олег Усманов — Frontend-разработчик</title>
+<meta name="description" content="Портфолио frontend-разработчика: HTML, CSS, JavaScript, React">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <nav class="container nav">
+    <a href="#hero" class="logo">ОУ</a>
+    <ul class="nav-links">
+      <li><a href="#about">Обо мне</a></li>
+      <li><a href="#skills">Навыки</a></li>
+      <li><a href="#projects">Проекты</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+    <button id="themeToggle" class="icon-btn" aria-label="Переключить тему">🌙</button>
+  </nav>
+</header>
+
+<main>
+  <section id="hero" class="hero container">
+    <p class="hero-hello">Привет, я</p>
+    <h1>Олег Усманов</h1>
+    <p class="hero-sub">Frontend-разработчик · HTML / CSS / JavaScript / React</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn">Смотреть проекты</a>
+      <a href="#contacts" class="btn btn-outline">Связаться</a>
+    </div>
+  </section>
+
+  <section id="about" class="section container">
+    <h2>Обо мне</h2>
+    <p>Frontend-разработчик. Верстаю адаптивные интерфейсы по макетам Figma,
+    пишу интерактивную логику на JavaScript и собираю приложения на React.
+    Ответственно отношусь к срокам и код-ревью, постоянно учусь новому.</p>
+  </section>
+
+  <section id="skills" class="section container">
+    <h2>Навыки</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><b>HTML5 / CSS3</b><span>семантика, Flexbox, Grid, адаптив</span></div>
+      <div class="skill-card"><b>JavaScript (ES6+)</b><span>DOM, события, fetch, промисы</span></div>
+      <div class="skill-card"><b>React</b><span>компоненты, хуки, состояние</span></div>
+      <div class="skill-card"><b>Git</b><span>ветки, pull request'ы</span></div>
+      <div class="skill-card"><b>REST API</b><span>интеграция с бэкендом</span></div>
+      <div class="skill-card"><b>Инструменты</b><span>VS Code, DevTools, Figma</span></div>
+    </div>
+  </section>
+
+  <section id="projects" class="section container">
+    <h2>Проекты</h2>
+    <div class="projects-grid">
+      <article class="project-card">
+        <h3>Интерактивная детская сказка</h3>
+        <p>Веб-версия сказки с анимациями и навигацией по главам.</p>
+        <p class="tags">HTML · CSS · JavaScript</p>
+        <a href="https://olegusmanov848.github.io/Usmanov-Oleg./" target="_blank" rel="noopener">Открыть демо →</a>
+      </article>
+      <article class="project-card">
+        <h3>Приложение «Погода»</h3>
+        <p>Поиск города, текущая погода и прогноз на 5 дней (Open-Meteo API).</p>
+        <p class="tags">JavaScript · API · localStorage</p>
+      </article>
+      <article class="project-card">
+        <h3>Список задач на React</h3>
+        <p>CRUD, фильтры, редактирование, сохранение в localStorage.</p>
+        <p class="tags">React · Hooks · localStorage</p>
+      </article>
+      <article class="project-card">
+        <h3>Интернет-магазин</h3>
+        <p>Каталог, поиск, фильтры, сортировка, корзина и оформление заказа.</p>
+        <p class="tags">React · API · Корзина</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contacts" class="section container">
+    <h2>Контакты</h2>
+    <p>Пишите — отвечаю быстро:</p>
+    <ul class="contacts-list">
+      <li>Телефон: <a href="tel:+79530004624">+7 953 000-46-24</a></li>
+      <li>Почта: <a href="mailto:usmanov.oleq@yandex.ru">usmanov.oleq@yandex.ru</a></li>
+      <li>GitHub: <a href="https://github.com/olegusmanov848" target="_blank" rel="noopener">github.com/olegusmanov848</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer container">
+  <span>© <span id="year"></span> Олег Усманов</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
