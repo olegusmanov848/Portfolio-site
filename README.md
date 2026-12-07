@@ -5,8 +5,7 @@
 чистые HTML5, CSS3 и JavaScript.
 
 ## Демо
-Смотреть онлайн: https://olegusmanov848.github.io/portfolio-site/
-*(ссылка появится после публикации — замените на свою)*
+Смотреть онлайн: https://github.com/olegusmanov848/Portfolio-site.git
 
 ## Стек
 - HTML5 (семантическая разметка)
